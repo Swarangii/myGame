@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "title": "Level 1: The Awakening",
+    "language": "Java",
+    "story": "Your stomach growls. The streets are cold. Suddenly, a man with a warm smile steps out of the shadows. 'Knowledge is the only way out of here,' he says. Let's start with the basics.",
+    "codeHint": "// How do you print \"Hello World\" in Java?",
+    "suffix": "(\"Hello World\");",
+    "expectedAnswer": "System.out.println",
+    "successMessage": "Excellent! You earned a loaf of bread! 🍞",
+    "foodReward": 10,
+    "theory": {
+      "title": "Joe's Notes: Chapter 1",
+      "intro": "If we are going to survive out here, you need to learn how to store things. In Java, we use Variables.",
+      "points": [
+        "Data Types: You must tell Java exactly what kind of item you are storing (e.g., int, String).",
+        "Syntax Rule: Every command in Java must end with a semicolon ;",
+        "Declaration: To create a box for food, you write: int foodCount = 10;"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "title": "Level 2: Securing the Bag",
+    "language": "Java",
+    "story": "The alleyway is getting colder. 'You earned that bread earlier,' Joe says. 'But we can't just carry it in our hands. We need a container.'",
+    "codeHint": "// Declare an integer variable named 'rations' and assign it the value of 5.",
+    "suffix": "",
+    "expectedAnswer": "int rations = 5;",
+    "successMessage": "Perfect! You've secured the rations. Let's keep moving. 🍞",
+    "foodReward": 5,
+    "theory": {
+      "title": "Joe's Notes: Chapter 2",
+      "intro": "Now that we have food, we need to make decisions based on what we have. We use 'If Statements' for this.",
+      "points": [
+        "Conditionals: If statements check if something is true before acting.",
+        "Syntax: if (rations > 0) { eat(); }"
+      ]
+    }
+  }
+]
